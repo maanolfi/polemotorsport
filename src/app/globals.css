@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary: #DA0235;
+    --color-accent-yellow: #FFD700;
+    --color-background-light: #F8F6F6;
+    --color-background-dark: #0A0A10;
+    --color-surface-dark: #12121A;
+    --color-card-dark: #161620;
+    --color-border-dark: #252535;
+
+    --font-display: "Space Grotesk", sans-serif;
+
+    --radius-DEFAULT: 0.25rem;
+    --radius-lg: 0.5rem;
+    --radius-xl: 0.75rem;
+}
+
+:root {
+    --background: #f8f6f6;
+    --foreground: #0f172a;
+}
+
+.dark {
+    --background: #0a0a0a;
+    --foreground: #ffffff;
+}
+
+body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-display);
+}
+
+.diagonal-bg {
+    clip-path: polygon(0 0, 100% 0, 100% 85%, 0% 100%);
+}
+
+.diagonal-divider {
+    clip-path: polygon(0 15%, 100% 0, 100% 100%, 0 100%);
+}
+
+.speed-line {
+    background: linear-gradient(90deg, transparent, #ec1313, transparent);
+    height: 2px;
+    width: 100px;
+    opacity: 0.6;
+}
+
+.speed-lines {
+    background-image: repeating-linear-gradient(-45deg,
+            transparent,
+            transparent 100px,
+            rgba(236, 19, 19, 0.05) 100px,
+            rgba(236, 19, 19, 0.05) 101px);
+}
+
+.carbon-pattern {
+    background-color: #0f0808;
+    background-image: radial-gradient(#1a0d0d 0.5px, transparent 0.5px);
+    background-size: 4px 4px;
+}
+
+.skew-bg {
+    clip-path: polygon(10% 0, 100% 0, 90% 100%, 0% 100%);
+}
+
+.skew-container {
+    transform: skewX(-6deg);
+}
+
+.unskew-content {
+    transform: skewX(6deg);
+}
+
+.hero-gradient {
+    background: linear-gradient(180deg, rgba(18, 8, 8, 0) 0%, rgba(18, 8, 8, 0.9) 100%);
+}
